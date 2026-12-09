@@ -16,10 +16,6 @@ find_package(X11 REQUIRED)
 # Qt 6.10: Usage of a private Qt module Foo now requires a call to find_package(Qt6 COMPONENTS FooPrivate) to make the Qt6::FooPrivate target available.
 find_package(Qt6 REQUIRED COMPONENTS GuiPrivate)
 
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTOUIC ON)
-set(CMAKE_AUTORCC ON)
-
 # source code and compilation
 set (LXQTCLIP_HEADERS
     qkeysequencewidget/qkeysequencewidget.h
