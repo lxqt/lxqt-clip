@@ -7,6 +7,8 @@ set(KF6_MINIMUM_VERSION "6.0.0")
 set(QT_MINIMUM_VERSION "6.10.0")
 
 find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
+include(LXQtTranslate)
+
 find_package(Qt6 ${QT_MINIMUM_VERSION} REQUIRED COMPONENTS Widgets DBus LinguistTools)
 find_package(KF6GuiAddons ${KF6_MINIMUM_VERSION} REQUIRED)
 find_package(X11 REQUIRED)
@@ -17,11 +19,6 @@ find_package(Qt6 REQUIRED COMPONENTS GuiPrivate)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTOUIC ON)
 set(CMAKE_AUTORCC ON)
-
-include(LXQtConfigVars)
-include(LXQtTranslateDesktop)
-include(LXQtCompilerSettings NO_POLICY_SCOPE)
-include(LXQtTranslate)
 
 # source code and compilation
 set (LXQTCLIP_HEADERS
