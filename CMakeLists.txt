@@ -39,7 +39,6 @@ set (LXQTCLIP_SOURCES
     src/clipboardwrap.cpp
     src/dbusinterface.cpp
     src/signalhandler.cpp
-    src/lxqt-clip.qrc
     qxt/qxtglobalshortcut.cpp
     qxt/qxtglobalshortcut_x11.cpp
 )
@@ -88,10 +87,6 @@ lxqt_translate_desktop(DESKTOP_FILES
 add_custom_target(autostart_desktop_files ALL DEPENDS ${DESKTOP_FILES})
 #************************************************
 
-QT6_WRAP_UI( LXQTCLIP_UI ${LXQTCLIP_FORMS} )
-QT6_WRAP_CPP( LXQTCLIP_MOC ${LXQTCLIP_HEADERS} )
-QT6_ADD_RESOURCES( LXQTCLIP_RCC ${LXQTCLIP_RESOURCES} )
-
 include_directories (
     ${CMAKE_CURRENT_SOURCE_DIR}/src
     ${CMAKE_CURRENT_BINARY_DIR}
@@ -104,9 +99,8 @@ include_directories(${CMAKE_CURRENT_SOURCE_DIR}/qxt)
 
 add_executable(lxqt-clip
     ${LXQTCLIP_SOURCES}
-    ${LXQTCLIP_UI}
-    ${LXQTCLIP_MOC}
-    ${LXQTCLIP_RCC}
+    ${LXQTCLIP_HEADERS}
+    ${LXQTCLIP_RESOURCES}
     ${LXQTCLIP_QM}
     ${LXQTCLIP_QM_LOADER}
 )
