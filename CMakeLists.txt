@@ -87,16 +87,6 @@ lxqt_translate_desktop(DESKTOP_FILES
 add_custom_target(autostart_desktop_files ALL DEPENDS ${DESKTOP_FILES})
 #************************************************
 
-include_directories (
-    ${CMAKE_CURRENT_SOURCE_DIR}/src
-    ${CMAKE_CURRENT_BINARY_DIR}
-    ${CMAKE_CURRENT_BINARY_DIR}/src
-    ${CMAKE_CURRENT_SOURCE_DIR}/qkeysequencewidget
-    ${CMAKE_CURRENT_SOURCE_DIR}/qxt
-    ${CMAKE_CURRENT_SOURCE_DIR}/qmenuview
-)
-include_directories(${CMAKE_CURRENT_SOURCE_DIR}/qxt)
-
 add_executable(lxqt-clip
     ${LXQTCLIP_SOURCES}
     ${LXQTCLIP_HEADERS}
