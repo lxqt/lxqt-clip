@@ -7,21 +7,11 @@ set(KF6_MINIMUM_VERSION "6.0.0")
 set(QT_MINIMUM_VERSION "6.10.0")
 
 find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
-find_package(Qt6 ${QT_MINIMUM_VERSION} REQUIRED COMPONENTS Widgets DBus LinguistTools)
+include(LXQtTranslate)
+
+find_package(Qt6 ${QT_MINIMUM_VERSION} REQUIRED COMPONENTS Widgets DBus LinguistTools GuiPrivate)
 find_package(KF6GuiAddons ${KF6_MINIMUM_VERSION} REQUIRED)
 find_package(X11 REQUIRED)
-
-# Qt 6.10: Usage of a private Qt module Foo now requires a call to find_package(Qt6 COMPONENTS FooPrivate) to make the Qt6::FooPrivate target available.
-find_package(Qt6 REQUIRED COMPONENTS GuiPrivate)
-
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTOUIC ON)
-set(CMAKE_AUTORCC ON)
-
-include(LXQtConfigVars)
-include(LXQtTranslateDesktop)
-include(LXQtCompilerSettings NO_POLICY_SCOPE)
-include(LXQtTranslate)
 
 # source code and compilation
 set (LXQTCLIP_HEADERS
@@ -98,24 +88,9 @@ lxqt_translate_desktop(DESKTOP_FILES
 add_custom_target(autostart_desktop_files ALL DEPENDS ${DESKTOP_FILES})
 #************************************************
 
-QT6_WRAP_UI( LXQTCLIP_UI ${LXQTCLIP_FORMS} )
-QT6_WRAP_CPP( LXQTCLIP_MOC ${LXQTCLIP_HEADERS} )
-QT6_ADD_RESOURCES( LXQTCLIP_RCC ${LXQTCLIP_RESOURCES} )
-
-include_directories (
-    ${CMAKE_CURRENT_SOURCE_DIR}/src
-    ${CMAKE_CURRENT_BINARY_DIR}
-    ${CMAKE_CURRENT_BINARY_DIR}/src
-    ${CMAKE_CURRENT_SOURCE_DIR}/qkeysequencewidget
-    ${CMAKE_CURRENT_SOURCE_DIR}/qxt
-    ${CMAKE_CURRENT_SOURCE_DIR}/qmenuview
-)
-include_directories(${CMAKE_CURRENT_SOURCE_DIR}/qxt)
-
 add_executable(lxqt-clip
     ${LXQTCLIP_SOURCES}
-    ${LXQTCLIP_UI}
-    ${LXQTCLIP_MOC}
+    ${LXQTCLIP_HEADERS}
     ${LXQTCLIP_RCC}
     ${LXQTCLIP_QM}
     ${LXQTCLIP_QM_LOADER}
