@@ -6,7 +6,7 @@
     <message>
         <location filename="../src/model.cpp" line="207"/>
         <source>Welcome to the lxqt-clip clipboard history applet</source>
-        <translation>lxqt-clip алмасу буфері тарихы апплетіне қош келдіңіз</translation>
+        <translation>Алмасу буферінің тарихын көрсететін lxqt-clip апплетіне қош келдіңіз</translation>
     </message>
 </context>
 <context>
@@ -29,7 +29,7 @@
     <message>
         <location filename="../src/preferencesdialog.ui" line="55"/>
         <source>The maximum count of dynamic items in the menu</source>
-        <translation>Мәзірдегі динамикалық элементтердің максималды саны</translation>
+        <translation>Мәзірдегі динамикалық элементтердің ең көп саны</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="61"/>
@@ -39,7 +39,7 @@
     <message>
         <location filename="../src/preferencesdialog.ui" line="77"/>
         <source>Maximum display size:</source>
-        <translation>Көрсетілетін максималды өлшем:</translation>
+        <translation>Көрсетілетін мәтіннің ең үлкен ұзындығы:</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="84"/>
@@ -54,27 +54,27 @@
     <message>
         <location filename="../src/preferencesdialog.ui" line="103"/>
         <source>Useful for bigger text blocks copied for example from dummy terminals (minicom, etc.)</source>
-        <translation>Мысалы, жалған терминалдардан (minicom, т.б.) көшірілген үлкен мәтін блоктары үшін пайдалы</translation>
+        <translation>Мысалы, minicom сияқты терминалдардан көшірілген ұзын мәтін үзінділеріне пайдалы</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="106"/>
         <source>Trim whitespaces for every line</source>
-        <translation>Әрбір жол үшін бос орындарды қию</translation>
+        <translation>Әр жолдың басы мен соңындағы бос орындарды алып тастау</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="113"/>
         <source>Keyboard shortcut:</source>
-        <translation>Пернетақта жарлығы:</translation>
+        <translation>Пернелер тіркесімі:</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="120"/>
         <source>Change global keyboard shortcut to invoke the menu on screen</source>
-        <translation>Мәзірді экранда шақыру үшін глобалды пернетақта жарлығын өзгерту</translation>
+        <translation>Мәзірді ашатын глобалды пернелер тіркесімін өзгерту</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="127"/>
         <source>Tray icon image:</source>
-        <translation>Жүйелік науа таңбашасының суреті:</translation>
+        <translation>Жүйелік трей таңбашасының суреті:</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="153"/>
@@ -94,12 +94,12 @@
     <message>
         <location filename="../src/preferencesdialog.ui" line="169"/>
         <source>Synchronize clipboard &amp; PSE when item selected</source>
-        <translation>Элемент таңдалған кезде алмасу буфері мен PSE синхрондау</translation>
+        <translation>Элемент таңдалғанда алмасу буфері мен PSE арасында синхрондау</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="174"/>
         <source>Synchronize clipboard &amp; PSE instantly</source>
-        <translation>Алмасу буфері мен PSE дереу синхрондау</translation>
+        <translation>Алмасу буфері мен PSE арасында дереу синхрондау</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="182"/>
@@ -109,7 +109,7 @@
     <message>
         <location filename="../src/preferencesdialog.ui" line="189"/>
         <source>Synchronize history to storage instantly</source>
-        <translation>Тарихты сақтау қоймасымен дереу синхрондау</translation>
+        <translation>Тарихты қоймаға дереу сақтау</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="209"/>
@@ -119,12 +119,12 @@
     <message>
         <location filename="../src/preferencesdialog.ui" line="225"/>
         <source>Sticky Items</source>
-        <translation>Жабысқақ элементтер</translation>
+        <translation>Бекітілген элементтер</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="231"/>
         <source>Sticky items are unchanged, always on top snippets in the menu</source>
-        <translation>Жабысқақ элементтер — мәзірдің жоғарғы жағында тұратын, өзгермейтін мәтін үзінділері</translation>
+        <translation>Бекітілген элементтер — мәзірдің жоғарғы жағында тұратын өзгермейтін мәтін үзінділері</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.ui" line="254"/>
@@ -171,8 +171,8 @@
         <source>On Wayland, apps can&apos;t handle global shortcuts.
  Set the shortcut in your compositor to call D-Bus instead,
  e.g.: &apos;qdbus6 org.lxqt.lxqt-clip /org/lxqt/clip show&apos;</source>
-        <translation>Wayland жүйесінде қолданбалар глобалды жарлықтарды өңдей алмайды.
- Оның орнына D-Bus шақыру жарлығын композиторыңызда орнатыңыз,
+        <translation>Wayland ортасында қолданбалар глобалды пернелер тіркесімдерін өңдей алмайды.
+ D-Bus шақыруына арналған тіркесімді композитор баптауларынан орнатыңыз,
  мысалы: &apos;qdbus6 org.lxqt.lxqt-clip /org/lxqt/clip show&apos;</translation>
     </message>
     <message>
@@ -188,7 +188,7 @@
     <message>
         <location filename="../src/preferencesdialog.cpp" line="93"/>
         <source>Use default icon</source>
-        <translation>Үнсіз келісім бойынша таңбашаны пайдалану</translation>
+        <translation>Әдепкі таңбашаны қолдану</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.cpp" line="138"/>
@@ -219,7 +219,7 @@
     <message>
         <location filename="../src/preferencesdialog.cpp" line="148"/>
         <source>Icon name:</source>
-        <translation>Таңбаша аты:</translation>
+        <translation>Таңбаша атауы:</translation>
     </message>
     <message>
         <location filename="../src/preferencesdialog.cpp" line="149"/>
@@ -230,7 +230,7 @@
         <location filename="../src/preferencesdialog.cpp" line="164"/>
         <location filename="../src/preferencesdialog.cpp" line="164"/>
         <source>Add New Sticky Item</source>
-        <translation>Жаңа жабысқақ элементті қосу</translation>
+        <translation>Жаңа бекітілген элементті қосу</translation>
     </message>
 </context>
 <context>
@@ -248,7 +248,7 @@
     <message>
         <location filename="../src/systray.cpp" line="52"/>
         <source>&amp;About ...</source>
-        <translation>Осы тур&amp;алы ...</translation>
+        <translation>Бағдарлама &amp;туралы ...</translation>
     </message>
     <message>
         <location filename="../src/systray.cpp" line="54"/>
@@ -278,7 +278,7 @@
     <message>
         <location filename="../src/systray.cpp" line="137"/>
         <source>Lightweight, clipboard history applet.&lt;p&gt;(c)&lt;ul&gt;&lt;li&gt;2010-2016&amp;nbsp;Petr&amp;nbsp;Vanek&amp;nbsp;&amp;lt;petr@yarpen.cz&amp;gt;&lt;/li&gt;&lt;li&gt;2026- LXQt team &lt;a href=&quot;https://lxqt-project.org&quot;&gt;lxqt-project.org&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;a href=&quot;https://github.com/lxqt/lxqt-clip/&quot;&gt;https://github.com/lxqt/lxqt-clip/&lt;/a&gt;&lt;p&gt;Support for global keyboard shortcut: %1</source>
-        <translation>Жеңіл алмасу буфері тарихының апплеті.&lt;p&gt;(c)&lt;ul&gt;&lt;li&gt;2010-2016&amp;nbsp;Petr&amp;nbsp;Vanek&amp;nbsp;&amp;lt;petr@yarpen.cz&amp;gt;&lt;/li&gt;&lt;li&gt;2026- LXQt team &lt;a href=&quot;https://lxqt-project.org&quot;&gt;lxqt-project.org&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;a href=&quot;https://github.com/lxqt/lxqt-clip/&quot;&gt;https://github.com/lxqt/lxqt-clip/&lt;/a&gt;&lt;p&gt;Глобалды пернетақта жарлығын қолдау: %1</translation>
+        <translation>Алмасу буферінің тарихын көрсететін жеңіл апплет.&lt;p&gt;(c)&lt;ul&gt;&lt;li&gt;2010-2016&amp;nbsp;Petr&amp;nbsp;Vanek&amp;nbsp;&amp;lt;petr@yarpen.cz&amp;gt;&lt;/li&gt;&lt;li&gt;2026- LXQt командасы &lt;a href=&quot;https://lxqt-project.org&quot;&gt;lxqt-project.org&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;a href=&quot;https://github.com/lxqt/lxqt-clip/&quot;&gt;https://github.com/lxqt/lxqt-clip/&lt;/a&gt;&lt;p&gt;Глобалды пернелер тіркесімін қолдау: %1</translation>
     </message>
     <message>
         <location filename="../src/systray.cpp" line="161"/>
@@ -296,12 +296,12 @@
     <message>
         <location filename="../src/item.cpp" line="189"/>
         <source>Url: %1</source>
-        <translation>Url: %1</translation>
+        <translation>URL: %1</translation>
     </message>
     <message>
         <location filename="../src/item.cpp" line="191"/>
         <source>Binary: %1</source>
-        <translation>Екілік: %1</translation>
+        <translation>Екілік дерек: %1</translation>
     </message>
     <message>
         <location filename="../src/item.cpp" line="243"/>
@@ -341,7 +341,7 @@
     <message>
         <location filename="../src/item.cpp" line="268"/>
         <source>Sticky Item (Plain Text)</source>
-        <translation>Жабысқақ элемент (жай мәтін)</translation>
+        <translation>Бекітілген элемент (жай мәтін)</translation>
     </message>
 </context>
 </TS>
